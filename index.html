@@ -1,18 +1,61 @@
 <!DOCTYPE html>
 <html data-page-lang="ko" lang="ko">
 <head>
+  <script id="helloled-lang-redirect">
+    (function () {
+      try {
+        var path = location.pathname.replace(/\/index\.html$/i, "").replace(/\/+$/, "");
+        if (path !== "") return;
+        if (/bot|crawler|spider|crawling|slurp|facebookexternalhit|embedly|quora link preview|whatsapp|telegrambot|discordbot|linkedinbot|pinterest|vkshare|w3c_validator/i.test(navigator.userAgent || "")) return;
+        var dirs = {ko:"ko",en:"en",ja:"ja",zh:"zh",zh_Hant:"zh-hant",es:"es",es_419:"es-419",pt:"pt",fr:"fr",de:"de",id:"id"};
+        function has(lang) { return Object.prototype.hasOwnProperty.call(dirs, lang); }
+        function match(tag) {
+          var raw = String(tag || "").toLowerCase().replace(/_/g, "-");
+          if (!raw) return "";
+          if (raw === "zh-hant" || raw.indexOf("zh-hant") === 0 || raw === "zh-tw" || raw === "zh-hk" || raw === "zh-mo") return "zh_Hant";
+          if (raw.indexOf("zh") === 0) return "zh";
+          if (raw === "es" || raw === "es-es") return "es";
+          if (raw === "es-419" || raw.indexOf("es-") === 0) return "es_419";
+          if (raw.indexOf("pt") === 0) return "pt";
+          if (raw === "in" || raw.indexOf("id") === 0) return "id";
+          var primary = raw.split("-")[0];
+          if (primary === "in") return "id";
+          return has(primary) ? primary : "";
+        }
+        var saved = "";
+        try { saved = localStorage.getItem("helloled-lang") || ""; } catch (e) {}
+        var next = has(saved) ? saved : "";
+        if (!next) {
+          var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+          for (var i = 0; i < list.length; i++) {
+            var hit = match(list[i]);
+            if (hit) { next = hit; break; }
+          }
+        }
+        if (!next || next === "ko") return;
+        location.replace("/" + dirs[next] + "/" + location.hash);
+      } catch (e) {}
+    })();
+  </script>
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>HELLO LED - 스마트폰 LED 전광판</title>
-  <meta name="description" content="스마트폰을 무료 LED 전광판으로 활용해 보세요. 콘서트 응원, 공항 픽업, 매장 홍보 문구를 가로 전체화면으로 크게 띄울 수 있습니다. 다양한 폰트, 네온 색상, 텍스트 스크롤, 시계 · 타이머 기능까지 완벽히 지원합니다.">
+  <title>HELLO LED - 핸드폰 LED 전광판 · 콘서트 응원 문구 앱</title>
+  <meta name="description" content="핸드폰·휴대폰을 무료 LED 전광판으로 써 보세요. 콘서트 응원 문구 띄우는법, 공항 픽업, 매장 안내를 가로 전체화면으로 크게 표시합니다. 네온 색상, 스크롤, 시계·타이머까지 지원합니다.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://helloled.yodams.com/">
+  <link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/">
   <link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/">
   <link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/">
   <link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/">
   <link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/">
+  <link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/">
+  <link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/">
+  <link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/">
   <link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/">
   <link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/">
   <link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/">
@@ -36,6 +79,11 @@
   <link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/">
   <link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/">
   <link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/">
+  <link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/">
+  <link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/">
+  <link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/">
+  <link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/">
+  <link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/">
   <link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/">
   <link rel="icon" type="image/png" href="/favicon.png" sizes="256x256">
   <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
@@ -46,11 +94,16 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="ja_JP">
   <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="zh_TW">
   <meta property="og:locale:alternate" content="es_ES">
   <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="id_ID">
   <meta property="og:site_name" content="HELLO LED">
-  <meta property="og:title" content="HELLO LED - 스마트폰 LED 전광판">
-  <meta property="og:description" content="스마트폰을 무료 LED 전광판으로 활용해 보세요. 콘서트 응원, 공항 픽업, 매장 홍보 문구를 가로 전체화면으로 크게 띄울 수 있습니다. 다양한 폰트, 네온 색상, 텍스트 스크롤, 시계 · 타이머 기능까지 완벽히 지원합니다.">
+  <meta property="og:title" content="HELLO LED - 핸드폰 LED 전광판 · 콘서트 응원 문구 앱">
+  <meta property="og:description" content="핸드폰·휴대폰을 무료 LED 전광판으로 써 보세요. 콘서트 응원 문구 띄우는법, 공항 픽업, 매장 안내를 가로 전체화면으로 크게 표시합니다. 네온 색상, 스크롤, 시계·타이머까지 지원합니다.">
   <meta property="og:url" content="https://helloled.yodams.com/">
   <meta property="og:image" content="https://helloled.yodams.com/og.png">
   <meta property="og:image:type" content="image/png">
@@ -58,8 +111,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="HELLO LED 로고: 파란 원 안에 다섯 색 점과 HELLO LED 이름">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="HELLO LED - 스마트폰 LED 전광판">
-  <meta name="twitter:description" content="스마트폰을 무료 LED 전광판으로 활용해 보세요. 콘서트 응원, 공항 픽업, 매장 홍보 문구를 가로 전체화면으로 크게 띄울 수 있습니다. 다양한 폰트, 네온 색상, 텍스트 스크롤, 시계 · 타이머 기능까지 완벽히 지원합니다.">
+  <meta name="twitter:title" content="HELLO LED - 핸드폰 LED 전광판 · 콘서트 응원 문구 앱">
+  <meta name="twitter:description" content="핸드폰·휴대폰을 무료 LED 전광판으로 써 보세요. 콘서트 응원 문구 띄우는법, 공항 픽업, 매장 안내를 가로 전체화면으로 크게 표시합니다. 네온 색상, 스크롤, 시계·타이머까지 지원합니다.">
   <meta name="twitter:image" content="https://helloled.yodams.com/og.png">
   <meta name="twitter:image:alt" content="HELLO LED 로고: 파란 원 안에 다섯 색 점과 HELLO LED 이름">
   <link rel="dns-prefetch" href="https://play.google.com">
@@ -334,12 +387,7 @@
         "contactType": "customer support",
         "email": "helloled@yodams.com",
         "availableLanguage": [
-          "ko",
-          "en",
-          "ja",
-          "zh-Hans",
-          "es",
-          "es-419"
+          "ko", "en", "ja", "zh-Hans", "zh-Hant", "es", "es-419", "pt-BR", "fr", "de", "id"
         ]
       }
     },
@@ -362,24 +410,14 @@
           "@type": "ServiceChannel",
           "serviceUrl": "https://play.google.com/store/apps/details?id=com.yodam.helloled",
           "availableLanguage": [
-            "ko",
-            "en",
-            "ja",
-            "zh-Hans",
-            "es",
-            "es-419"
+            "ko", "en", "ja", "zh-Hans", "zh-Hant", "es", "es-419", "pt-BR", "fr", "de", "id"
           ]
         },
         {
           "@type": "ServiceChannel",
           "serviceUrl": "https://apps.apple.com/app/id6816627023",
           "availableLanguage": [
-            "ko",
-            "en",
-            "ja",
-            "zh-Hans",
-            "es",
-            "es-419"
+            "ko", "en", "ja", "zh-Hans", "zh-Hant", "es", "es-419", "pt-BR", "fr", "de", "id"
           ]
         }
       ],
@@ -440,8 +478,8 @@
       "@type": "WebPage",
       "@id": "https://helloled.yodams.com/#webpage",
       "url": "https://helloled.yodams.com/",
-      "name": "HELLO LED - 스마트폰 LED 전광판",
-      "description": "스마트폰을 무료 LED 전광판으로 활용해 보세요. 콘서트 응원, 공항 픽업, 매장 홍보 문구를 가로 전체화면으로 크게 띄울 수 있습니다. 다양한 폰트, 네온 색상, 텍스트 스크롤, 시계 · 타이머 기능까지 완벽히 지원합니다.",
+      "name": "HELLO LED - 핸드폰 LED 전광판 · 콘서트 응원 문구 앱",
+      "description": "핸드폰·휴대폰을 무료 LED 전광판으로 써 보세요. 콘서트 응원 문구 띄우는법, 공항 픽업, 매장 안내를 가로 전체화면으로 크게 표시합니다. 네온 색상, 스크롤, 시계·타이머까지 지원합니다.",
       "inLanguage": "ko",
       "isPartOf": {
         "@id": "https://helloled.yodams.com/#website"
@@ -466,7 +504,7 @@
         }
       ],
       "datePublished": "2026-09-21",
-      "dateModified": "2026-11-04",
+      "dateModified": "2026-12-14",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://helloled.yodams.com/og.png",
@@ -477,21 +515,21 @@
       "image": [
         {
           "@type": "ImageObject",
-          "url": "https://helloled.yodams.com/screens/led-marquee.png",
+          "url": "https://helloled.yodams.com/screens/led-marquee.webp",
           "width": 960,
           "height": 540,
           "caption": "HELLO LED에서 분홍 네온 색으로 띄운 콘서트 응원 문구"
         },
         {
           "@type": "ImageObject",
-          "url": "https://helloled.yodams.com/screens/led-clock.png",
+          "url": "https://helloled.yodams.com/screens/led-clock.webp",
           "width": 960,
           "height": 540,
           "caption": "HELLO LED 가로 전체화면에 표시된 시계 21:48"
         },
         {
           "@type": "ImageObject",
-          "url": "https://helloled.yodams.com/screens/led-dots.png",
+          "url": "https://helloled.yodams.com/screens/led-dots.webp",
           "width": 960,
           "height": 540,
           "caption": "스마트폰 사진을 LED 도트 패턴으로 바꾼 분홍 하트"
@@ -508,17 +546,12 @@
       "alternateName": "헬로 LED",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Android, iOS",
-      "softwareVersion": "1.0.4",
+      "softwareVersion": "1.0.5",
       "isAccessibleForFree": true,
       "inLanguage": [
-        "ko",
-        "en",
-        "ja",
-        "zh-Hans",
-        "es",
-        "es-419"
+        "ko", "en", "ja", "zh-Hans", "zh-Hant", "es", "es-419", "pt-BR", "fr", "de", "id"
       ],
-      "description": "스마트폰을 무료 LED 전광판으로 활용해 보세요. 콘서트 응원, 공항 픽업, 매장 홍보 문구를 가로 전체화면으로 크게 띄울 수 있습니다. 다양한 폰트, 네온 색상, 텍스트 스크롤, 시계 · 타이머 기능까지 완벽히 지원합니다.",
+      "description": "핸드폰·휴대폰을 무료 LED 전광판으로 써 보세요. 콘서트 응원 문구 띄우는법, 공항 픽업, 매장 안내를 가로 전체화면으로 크게 표시합니다. 네온 색상, 스크롤, 시계·타이머까지 지원합니다.",
       "featureList": [
         "기본 네온 색 5가지(빨강, 노랑, 초록, 파랑, 분홍)와 직접 고른 색, 글자 크기, 밝기, 스크롤 속도, 깜빡임과 발광 효과, 글꼴 11종",
         "가로 전용 전체화면 LED 전광판과 화면 자동 꺼짐 방지",
@@ -537,9 +570,9 @@
         "https://apps.apple.com/app/id6816627023"
       ],
       "screenshot": [
-        "https://helloled.yodams.com/screens/led-marquee.png",
-        "https://helloled.yodams.com/screens/led-clock.png",
-        "https://helloled.yodams.com/screens/led-dots.png"
+        "https://helloled.yodams.com/screens/led-marquee.webp",
+        "https://helloled.yodams.com/screens/led-clock.webp",
+        "https://helloled.yodams.com/screens/led-dots.webp"
       ],
       "offers": [
         {
@@ -603,7 +636,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "스마트폰을 LED 전광판으로 만들 수 있나요?",
+          "name": "핸드폰·휴대폰을 무료 LED 전광판으로 만들 수 있나요?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "네. HELLO LED를 쓰면 별도의 LED 전광판 장비 없이 스마트폰 화면을 가로 전체화면 LED 전광판으로 쓸 수 있습니다. 원하는 문구를 입력하고 글자 색, 크기, 밝기, 글꼴, 스크롤 속도를 설정하면 됩니다."
@@ -679,9 +712,14 @@
             <option value="ko" selected lang="ko">한국어</option>
             <option value="en" lang="en">English</option>
             <option value="ja" lang="ja">日本語</option>
-            <option value="zh" lang="zh-Hans">中文</option>
+            <option value="zh" lang="zh-Hans">简体中文</option>
+            <option value="zh_Hant" lang="zh-Hant">繁體中文</option>
             <option value="es" lang="es">Español</option>
             <option value="es_419" lang="es-419">Español (LatAm)</option>
+            <option value="pt" lang="pt-BR">Português</option>
+            <option value="fr" lang="fr">Français</option>
+            <option value="de" lang="de">Deutsch</option>
+            <option value="id" lang="id">Bahasa Indonesia</option>
           </select>
           <span class="lang-switch-label" aria-hidden="true">한국어</span>
         </div>
@@ -946,7 +984,7 @@
         <div class="faq-list">
           <details class="reveal" open>
             <summary class="flex cursor-pointer items-center justify-between gap-4 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-700">
-              <h3 data-i18n="faq1q">스마트폰을 LED 전광판으로 만들 수 있나요?</h3>
+              <h3 data-i18n="faq1q">핸드폰·휴대폰을 무료 LED 전광판으로 만들 수 있나요?</h3>
               <span class="faq-chevron shrink-0 text-muted transition-transform" aria-hidden="true">▾</span>
             </summary>
             <p class="text-muted" data-i18n="faq1a">네. HELLO LED를 쓰면 별도의 LED 전광판 장비 없이 스마트폰 화면을 가로 전체화면 LED 전광판으로 쓸 수 있습니다. 원하는 문구를 입력하고 글자 색, 크기, 밝기, 글꼴, 스크롤 속도를 설정하면 됩니다.</p>
@@ -1048,12 +1086,17 @@
       </div>
     </div>
     <nav class="site-footer-langs" aria-label="언어" data-i18n-aria="langLinksLabel">
-      <a class="inline-flex min-h-11 items-center font-semibold text-ink" data-lang="ko" href="https://helloled.yodams.com/" aria-current="page">한국어</a>
+      <a class="inline-flex min-h-11 items-center font-semibold text-ink" data-lang="ko" href="https://helloled.yodams.com/ko/" aria-current="page">한국어</a>
       <a class="inline-flex min-h-11 items-center hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-700" data-lang="en" href="https://helloled.yodams.com/en/">English</a>
       <a class="inline-flex min-h-11 items-center hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-700" data-lang="ja" href="https://helloled.yodams.com/ja/">日本語</a>
-      <a class="inline-flex min-h-11 items-center hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-700" data-lang="zh" href="https://helloled.yodams.com/zh/">中文</a>
+      <a class="inline-flex min-h-11 items-center hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-700" data-lang="zh" href="https://helloled.yodams.com/zh/">简体中文</a>
+      <a class="inline-flex min-h-11 items-center hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-700" data-lang="zh_Hant" href="https://helloled.yodams.com/zh-hant/">繁體中文</a>
       <a class="inline-flex min-h-11 items-center hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-700" data-lang="es" href="https://helloled.yodams.com/es/">Español</a>
       <a class="inline-flex min-h-11 items-center hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-700" data-lang="es_419" href="https://helloled.yodams.com/es-419/">Español (LatAm)</a>
+      <a class="inline-flex min-h-11 items-center hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-700" data-lang="pt" href="https://helloled.yodams.com/pt/">Português</a>
+      <a class="inline-flex min-h-11 items-center hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-700" data-lang="fr" href="https://helloled.yodams.com/fr/">Français</a>
+      <a class="inline-flex min-h-11 items-center hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-700" data-lang="de" href="https://helloled.yodams.com/de/">Deutsch</a>
+      <a class="inline-flex min-h-11 items-center hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-700" data-lang="id" href="https://helloled.yodams.com/id/">Bahasa Indonesia</a>
     </nav>
   </footer>
 

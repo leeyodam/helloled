@@ -2,11 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://helloled.yodams.com/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/"/>
     <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/"/>
@@ -30,6 +36,11 @@
     <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/"/>
     <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/"/>
     <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/"/>
     <image:image>
       <image:loc>https://helloled.yodams.com/screens/led-marquee.png</image:loc>
@@ -46,11 +57,17 @@
   </url>
   <url>
     <loc>https://helloled.yodams.com/privacy.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/privacy.html"/>
@@ -74,15 +91,26 @@
     <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/privacy.html"/>
   </url>
   <url>
     <loc>https://helloled.yodams.com/en/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/"/>
     <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/"/>
@@ -106,6 +134,11 @@
     <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/"/>
     <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/"/>
     <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/"/>
     <image:image>
       <image:loc>https://helloled.yodams.com/screens/led-marquee.png</image:loc>
@@ -122,11 +155,17 @@
   </url>
   <url>
     <loc>https://helloled.yodams.com/en/privacy.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/privacy.html"/>
@@ -150,15 +189,26 @@
     <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/privacy.html"/>
   </url>
   <url>
     <loc>https://helloled.yodams.com/ja/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/"/>
     <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/"/>
@@ -182,6 +232,11 @@
     <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/"/>
     <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/"/>
     <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/"/>
     <image:image>
       <image:loc>https://helloled.yodams.com/screens/led-marquee.png</image:loc>
@@ -198,11 +253,17 @@
   </url>
   <url>
     <loc>https://helloled.yodams.com/ja/privacy.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/privacy.html"/>
@@ -226,15 +287,26 @@
     <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/privacy.html"/>
   </url>
   <url>
     <loc>https://helloled.yodams.com/zh/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/"/>
     <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/"/>
@@ -258,6 +330,11 @@
     <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/"/>
     <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/"/>
     <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/"/>
     <image:image>
       <image:loc>https://helloled.yodams.com/screens/led-marquee.png</image:loc>
@@ -274,11 +351,17 @@
   </url>
   <url>
     <loc>https://helloled.yodams.com/zh/privacy.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/privacy.html"/>
@@ -302,15 +385,26 @@
     <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/privacy.html"/>
   </url>
   <url>
     <loc>https://helloled.yodams.com/es/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/"/>
     <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/"/>
@@ -334,6 +428,11 @@
     <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/"/>
     <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/"/>
     <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/"/>
     <image:image>
       <image:loc>https://helloled.yodams.com/screens/led-marquee.png</image:loc>
@@ -350,11 +449,17 @@
   </url>
   <url>
     <loc>https://helloled.yodams.com/es/privacy.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/privacy.html"/>
@@ -378,15 +483,26 @@
     <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/privacy.html"/>
   </url>
   <url>
     <loc>https://helloled.yodams.com/es-419/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/"/>
     <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/"/>
@@ -410,6 +526,11 @@
     <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/"/>
     <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/"/>
     <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/"/>
     <image:image>
       <image:loc>https://helloled.yodams.com/screens/led-marquee.png</image:loc>
@@ -426,11 +547,17 @@
   </url>
   <url>
     <loc>https://helloled.yodams.com/es-419/privacy.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/privacy.html"/>
@@ -454,6 +581,501 @@
     <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/privacy.html"/>
+  </url>
+<url>
+    <loc>https://helloled.yodams.com/zh-hant/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-VE" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-EC" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-GT" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-BO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-HN" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PY" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-SV" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-NI" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PA" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/"/>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-marquee.png</image:loc>
+      <image:caption>HELLO LED 用粉色霓虹顯示演唱會應援文字的畫面</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-clock.png</image:loc>
+      <image:caption>HELLO LED 在橫屏全屏上顯示的時鐘 21:48</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-dots.png</image:loc>
+      <image:caption>手機照片轉換成的粉色心形 LED 點陣</image:caption>
+    </image:image>
+  </url>
+<url>
+    <loc>https://helloled.yodams.com/zh-hant/privacy.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-VE" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-EC" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-GT" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-BO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-HN" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PY" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-SV" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-NI" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PA" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/privacy.html"/>
+  </url>
+<url>
+    <loc>https://helloled.yodams.com/pt/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-VE" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-EC" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-GT" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-BO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-HN" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PY" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-SV" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-NI" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PA" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/"/>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-marquee.png</image:loc>
+      <image:caption>Tela do HELLO LED com uma torcida em neon rosa</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-clock.png</image:loc>
+      <image:caption>Relógio do HELLO LED em tela cheia horizontal mostrando 21:48</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-dots.png</image:loc>
+      <image:caption>Uma foto do celular convertida em um coração rosa de pontos de LED</image:caption>
+    </image:image>
+  </url>
+<url>
+    <loc>https://helloled.yodams.com/pt/privacy.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-VE" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-EC" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-GT" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-BO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-HN" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PY" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-SV" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-NI" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PA" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/privacy.html"/>
+  </url>
+<url>
+    <loc>https://helloled.yodams.com/fr/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-VE" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-EC" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-GT" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-BO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-HN" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PY" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-SV" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-NI" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PA" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/"/>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-marquee.png</image:loc>
+      <image:caption>Écran HELLO LED avec un message de soutien en néon rose</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-clock.png</image:loc>
+      <image:caption>Horloge HELLO LED en plein écran horizontal affichant 21:48</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-dots.png</image:loc>
+      <image:caption>Photo de téléphone convertie en un cœur rose en points LED</image:caption>
+    </image:image>
+  </url>
+<url>
+    <loc>https://helloled.yodams.com/fr/privacy.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-VE" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-EC" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-GT" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-BO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-HN" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PY" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-SV" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-NI" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PA" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/privacy.html"/>
+  </url>
+<url>
+    <loc>https://helloled.yodams.com/de/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-VE" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-EC" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-GT" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-BO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-HN" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PY" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-SV" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-NI" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PA" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/"/>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-marquee.png</image:loc>
+      <image:caption>HELLO LED-Bildschirm mit einem rosa Neon-Anfeuerungstext</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-clock.png</image:loc>
+      <image:caption>HELLO LED-Uhr im horizontalen Vollbild mit 21:48</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-dots.png</image:loc>
+      <image:caption>Ein Handyfoto, umgewandelt in ein rosa Herz aus LED-Punkten</image:caption>
+    </image:image>
+  </url>
+<url>
+    <loc>https://helloled.yodams.com/de/privacy.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-VE" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-EC" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-GT" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-BO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-HN" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PY" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-SV" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-NI" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PA" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/privacy.html"/>
+  </url>
+<url>
+    <loc>https://helloled.yodams.com/id/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-VE" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-EC" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-GT" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-BO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-HN" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PY" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-SV" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-NI" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PA" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/"/>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-marquee.png</image:loc>
+      <image:caption>Layar HELLO LED dengan pesan dukungan neon merah muda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-clock.png</image:loc>
+      <image:caption>Jam HELLO LED layar penuh horizontal yang menampilkan 21:48</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://helloled.yodams.com/screens/led-dots.png</image:loc>
+      <image:caption>Foto ponsel yang diubah menjadi hati merah muda dari titik LED</image:caption>
+    </image:image>
+  </url>
+<url>
+    <loc>https://helloled.yodams.com/id/privacy.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://helloled.yodams.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helloled.yodams.com/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://helloled.yodams.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-SG" href="https://helloled.yodams.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://helloled.yodams.com/zh-hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://helloled.yodams.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://helloled.yodams.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-US" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-VE" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-EC" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-GT" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-BO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-HN" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PY" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-SV" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-NI" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PA" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-UY" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-PR" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es-CU" href="https://helloled.yodams.com/es-419/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://helloled.yodams.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helloled.yodams.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://helloled.yodams.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://helloled.yodams.com/id/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://helloled.yodams.com/privacy.html"/>
   </url>
 </urlset>

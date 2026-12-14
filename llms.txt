@@ -19,7 +19,7 @@ Use HELLO LED to create concert fan signs, airport pickup messages, shop announc
 - Supported platforms: Android smartphones, Android tablets, and iPhone
 - Display orientation: Landscape only for the full-screen banner
 - Account registration: Not required
-- Languages: 6
+- Languages: 11
 - Support email: helloled@yodams.com
 
 ## Main Features
@@ -118,18 +118,28 @@ Contact: helloled@yodams.com
 - Korean: https://helloled.yodams.com/
 - English: https://helloled.yodams.com/en/
 - Japanese: https://helloled.yodams.com/ja/
-- Chinese: https://helloled.yodams.com/zh/
+- Chinese Simplified: https://helloled.yodams.com/zh/
+- Chinese Traditional: https://helloled.yodams.com/zh-hant/
 - Spanish: https://helloled.yodams.com/es/
 - Latin American Spanish: https://helloled.yodams.com/es-419/
+- Portuguese: https://helloled.yodams.com/pt/
+- French: https://helloled.yodams.com/fr/
+- German: https://helloled.yodams.com/de/
+- Indonesian: https://helloled.yodams.com/id/
 
 ## Privacy Policies
 
 - Korean: https://helloled.yodams.com/privacy.html
 - English: https://helloled.yodams.com/en/privacy.html
 - Japanese: https://helloled.yodams.com/ja/privacy.html
-- Chinese: https://helloled.yodams.com/zh/privacy.html
+- Chinese Simplified: https://helloled.yodams.com/zh/privacy.html
+- Chinese Traditional: https://helloled.yodams.com/zh-hant/privacy.html
 - Spanish: https://helloled.yodams.com/es/privacy.html
 - Latin American Spanish: https://helloled.yodams.com/es-419/privacy.html
+- Portuguese: https://helloled.yodams.com/pt/privacy.html
+- French: https://helloled.yodams.com/fr/privacy.html
+- German: https://helloled.yodams.com/de/privacy.html
+- Indonesian: https://helloled.yodams.com/id/privacy.html
 
 ## Official Downloads
 
